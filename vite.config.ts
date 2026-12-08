@@ -1,2 +1,4 @@
 import { defineConfig } from 'vite'
-export default defineConfig({ base: process.env.GITHUB_PAGES_BASE || '/' })
+
+// Relative paths also work from a GitHub Pages repository subdirectory.
+export default defineConfig({ base: './' })
